@@ -13,8 +13,7 @@ Architecture CAD/BIM and rendering for Windows. Draw the floor plan, see the bui
 - [Lisans satın al](https://buy.polar.sh/polar_cl_RlITIX0e9QPMRYVvLOLa5PwTTMR9i73cgDcut3FXBVs): 199 USD, tek ödeme, 2 bilgisayar, bir yıllık yeni özellikler dahil. Satın aldığınız lisans internetsiz de çalışır.
 - Kurulum dosyası kod imzalı değil. Windows "Windows kişisel bilgisayarınızı korudu" derse "Ek bilgi", sonra "Yine de çalıştır"ı seçin. Dosyayı yalnızca bu sayfadan indirin.
 - Render motoru (Blender, GNU GPL) ilk gerektiğinde blender.org'dan bir kez indirilir (yaklaşık 400 MB, diskte 950 MB).
-- DWG dosyaları için ücretsiz ODA File Converter ayrıca kurulmalıdır.
-- İsteğe bağlı yapay zekâ asistanı sizin kurduğunuz Claude Code'u kullanır. RoboMimar, Anthropic'e bağlı değildir ve Anthropic tarafından desteklenmez.
+- İsteğe bağlı yapay zekâ asistanı Anthropic'in Claude Code programıyla çalışır; panelden kurulur (yaklaşık 330 MB) ve kendi Claude hesabınızla kullanılır. RoboMimar, Anthropic'e bağlı değildir ve Anthropic tarafından desteklenmez.
 
 Destek: [yeepylabs@gmail.com](mailto:yeepylabs@gmail.com). Programda Yardım → Sorun bildir ile oluşan zip dosyasını ekleyin.
 
@@ -27,8 +26,7 @@ Destek: [yeepylabs@gmail.com](mailto:yeepylabs@gmail.com). Programda Yardım →
 - [Buy a licence](https://buy.polar.sh/polar_cl_RlITIX0e9QPMRYVvLOLa5PwTTMR9i73cgDcut3FXBVs): US$199, one payment, 2 computers, one year of new features included. A licence you bought also works offline.
 - The installer is not code-signed. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway". Download it only from this page.
 - The render engine (Blender, GNU GPL) is downloaded once from blender.org when first needed (about 400 MB, 950 MB on disk).
-- DWG files need the free ODA File Converter, installed separately.
-- The optional AI assistant uses the Claude Code you install yourself. RoboMimar is not affiliated with or endorsed by Anthropic.
+- The optional AI assistant works with Anthropic's Claude Code; you install it from the panel (about 330 MB) and use your own Claude account. RoboMimar is not affiliated with or endorsed by Anthropic.
 
 Support: [yeepylabs@gmail.com](mailto:yeepylabs@gmail.com). Attach the zip file made by Help → Report a problem.
 
